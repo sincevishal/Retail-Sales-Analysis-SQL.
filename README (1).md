@@ -149,6 +149,8 @@ the dataset.
 
 **Vishal Chauhan**\
 Aspiring Database Developer \| PostgreSQL \| SQL
+For more content on SQL, data analysis, and other data-related topics, make sure to follow me on social media
+- **Linkedin**:https://www.linkedin.com/feed/
 
 ------------------------------------------------------------------------
 
